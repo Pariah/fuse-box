@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: |cfff2de5cFuse|r Box
+## Notes: Named sets of addons, a preview before every switch, and what each addon costs in memory.
+## Author: Xpariah
+## Version: 0.1.0
+## Category: Miscellaneous
+## IconTexture: Interface\AddOns\FuseBox\Media\Textures\Logo64
+## Dependencies: Xlibris
+## SavedVariables: FuseBoxDB
+## X-Xlibris: module
+## X-Xlibris-Accent: F2DE5C
+## X-Xlibris-Logo: Logo
+## X-Xlibris-Slash: /fuse
+
+# Core: settings and events; the installed addons; sets and pins; plans, switching, going back; memory and CPU
+Core\Init.lua
+Core\Addons.lua
+Core\Sets.lua
+Core\Switch.lua
+Core\Measure.lua
+
+# Look, the recycled-row list, the pages and the window
+UI\List.lua
+UI\Pages.lua
+UI\Window.lua
