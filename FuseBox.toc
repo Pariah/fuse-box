@@ -1,5 +1,6 @@
 ## Interface: 16001
-## Title: |cfff2de5cFuse|r Box
+## Title: |cff7ba7e6Xlibris|r Fuse Box
+## Group: Xlibris
 ## Notes: Named sets of addons, a preview before every switch, and what each addon costs in memory.
 ## Author: Xpariah
 ## Version: 0.1.0
